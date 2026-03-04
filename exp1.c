@@ -1,4 +1,4 @@
-// To write  a program for implementing process management using the following system calls of UNIX operating  system: fork, exec, getpid, wait. 
+// To write  a program for implementing process management using the following system calls of UNIX operating  system: fork, exec, getpid, wait, exit. 
 
 #include <stdio.h>
 #include <stdlib.h>
