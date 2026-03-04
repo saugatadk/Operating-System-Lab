@@ -36,16 +36,15 @@ int main(int arc, char* ar[]) {
 
 // Output:
 // Child Process
-// Child Process ID: 359
-// Child Process Parent ID: 358
+// Child Process ID: 169620
+// Child Process Parent ID: 169619
 // Executing 'ls'...
 
-// destfile.txt  exp1.c  exp2.exe  exp3.exe  exp4.exe  exp5.exe
-// exp1          exp2.c  exp3.c    exp4.c    exp5.c    testfile.txt
+// destfile.txt  exp1  exp1.c  exp2  exp2.c  exp3  exp3.c  exp4  exp4.c  exp5  exp5.c  sourcefile.txt  testfile.txt
 
 
 // Parent Process
-// Parent Process ID: 358
+// Parent Process ID: 169619
 // Executing 'cat testfile.txt'...
 
 // Test content for exp1
