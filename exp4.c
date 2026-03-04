@@ -33,6 +33,7 @@ int main() {
                     printf("\n BUFFER IS EMPTY \n");
                 break;
             case 3:
+                printf("Exit\n");
                 exit(0);
                 break;
         }
